@@ -105,18 +105,34 @@ Performed a simulated Nginx service outage to practise:
 
 ## Project Evidence
 
-Configuration, deployment, monitoring and troubleshooting screenshots are available in the [screenshots directory](screenshots/).
+## Project Evidence
 
-## Key Learning Outcomes
+### Azure Cloud Infrastructure Deployment
+Custom webpage deployed using Nginx on an Azure Ubuntu virtual machine.
 
-- Linux systems administration
-- Cloud infrastructure provisioning
-- Identity and access management
-- Network security fundamentals
-- Bash scripting and task automation
-- Infrastructure monitoring
-- Technical troubleshooting
-- Technical documentation
+![Azure Web Deployment](screenshots/09-azure-custom-webpage.png)
+
+### Linux Access Control
+Implementation and testing of group-based file permissions and directory access restrictions.
+
+![Linux Access Control](screenshots/04-file-permissions-and-access-control.png)
+
+### System Health Monitoring
+Custom Bash script monitoring system resources, disk capacity and service availability.
+
+![System Health Monitoring](screenshots/08-azure-health-monitoring.png)
+
+### Automated Monitoring
+Scheduled system health reporting using cron at five-minute intervals.
+
+![Cron Automation](screenshots/10-azure-cron-automation.webp)
+
+### Service Troubleshooting and Recovery
+Simulated service failure, log investigation and successful Nginx service recovery.
+
+![Service Recovery](screenshots/06-service-troubleshooting-and-recovery.png)
+
+Additional configuration and deployment evidence is available in the [screenshots directory](screenshots/).
 
 ## Future Improvements
 
